@@ -1,0 +1,27 @@
+# Xcode user data
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+*.xcworkspace/
+
+# Build artifacts
+build/
+DerivedData/
+*.app
+*.dSYM.zip
+*.dSYM
+
+# Secrets & credentials
+.env
+*.env
+*.pem
+*.key
+*.token
+
+# macOS
+.DS_Store
+*.swp
+*~
+
+# Claude Code
+.claude/

@@ -1,0 +1,12 @@
+LidLight
+Copyright 2026 Axel Lindmarker
+
+This product includes code derived from LidAngleSensor
+(https://github.com/samhenrigold/LidAngleSensor),
+originally written by Sam Henri Gold.
+
+LidAngleSensor is licensed under the Apache License, Version 2.0.
+The original Objective-C implementation was ported to Swift and modified
+for integration with this project's architecture.
+
+See THIRD-PARTY-LICENSES/LidAngleSensor-LICENSE for the full license text.
